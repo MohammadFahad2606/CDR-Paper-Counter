@@ -1,0 +1,11 @@
+# ✅ robots.txt — CDR Paper Counter (2025)
+User-agent: *
+Allow: /
+
+# Block temporary or private directories (if added later)
+Disallow: /temp/
+Disallow: /api/
+Disallow: /admin/
+
+# Sitemap URL for search engines
+Sitemap: https://cdr-paper-counter.vercel.app/sitemap.xml
